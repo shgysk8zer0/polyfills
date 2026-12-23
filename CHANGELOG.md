@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [v9.8.8] - 2026-12-22
+## [v0.8.8] - 2026-12-22
 
 ## Added
 - Add [`document[parsed|contentLoaded|loaded]`](https://github.com/whatwg/dom/issues/568#issuecomment-363633336)
