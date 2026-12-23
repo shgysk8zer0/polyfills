@@ -87,7 +87,7 @@
     "@shgysk8zer0/js-utils": "^1.0.3",
     "htmlhint": "^1.8.0",
     "http-server": "^14.1.1",
-    "rollup": "^4.53.5",
+    "rollup": "^5.1.0",
     "string-dedent": "^3.0.2",
     "urlpattern-polyfill": "^10.1.0"
   },
